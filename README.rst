@@ -4,7 +4,7 @@
    :target: https://github.com/lsst-sims/smtn-021/actions/
 
 ###################################################################
-Feature Based Scheduler Configuration for the Start of Rubin's LSST
+Feature Based Scheduler Configuration for Rubin's LSST
 ###################################################################
 
 SMTN-021
