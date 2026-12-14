@@ -1,5 +1,5 @@
 ###################################################################
-Feature Based Scheduler Configuration for the Start of Rubin's LSST
+Feature Based Scheduler Configuration for the LSST
 ###################################################################
 
 .. abstract::
